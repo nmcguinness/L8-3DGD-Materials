@@ -1,3 +1,6 @@
+# Untracked copy of the project made during the UE 5.9 upgrade. The live project is unreal/.
+/unreal 5.9/
+
 # Unreal generated folders, in any project folder (unreal/, unreal 5.9/, ...)
 # and in every plugin. The editor and build tools recreate all of these.
 **/Binaries/
