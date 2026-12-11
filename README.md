@@ -73,6 +73,7 @@ These resources sit outside the weekly sequence. Use them alongside the notes wh
 | [Unreal asset naming conventions](supplementary/unreal-naming-conventions.md) | Reference | Naming every asset you create in the demos and labs, so others can identify its type and purpose without opening it |
 | [Unreal lab folder conventions](supplementary/unreal-lab-folder-conventions.md) | Reference | Setting up the folders for each lab, so every asset has one predictable location |
 | [Noise in Unreal materials](supplementary/unreal-material-noise.md) | Reading | Choosing between blue, Perlin, Simplex, Voronoi and fBm noise, and deciding when to bake noise into a texture |
+| [Developing a water material in eight stages](supplementary/unreal-material-water-development.md) | Reading | Seeing what each layer of a water material adds and costs, from depth colour to swell and shore foam, with a saved material for every stage |
 | [Material node glossary](supplementary/unreal-material-node-glossary.md) | Reference | Looking up any material node used in the node-based notes and labs: what it does, its pins and where it is typically used |
 | [Spherical Coordinates Explorer](interactive/spherical_coordinates_explorer.html) | Interactive demo | Seeing spherical to Cartesian conversion, lat-long mapping and two-channel normal packing. Used in the Week 2 extra reading |
 | [Texel Path Explorer](interactive/texel_path_explorer.html) | Interactive demo | Following a texture sample through the GPU cache to video memory. Used in the Week 2 extra reading |
